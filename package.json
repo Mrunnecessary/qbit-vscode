@@ -1,0 +1,66 @@
+{
+  "name": "qbit-toolkit",
+  "displayName": "Qbit Toolkit: work scripts and troubleshooting",
+  "description": "Launcher for Qbit: work-script pages, step-by-step troubleshooting, the Telecom RCA tool, pipeline starters and free labs. Opens tryqbit.com; no scripts inside.",
+  "version": "1.2.0",
+  "publisher": "tryqbit",
+  "license": "MIT",
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mrunnecessary/qbit-vscode"
+  },
+  "homepage": "https://www.tryqbit.com/toolkit.html",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "keywords": [
+    "devops",
+    "linux",
+    "kubernetes",
+    "aws",
+    "azure",
+    "terraform",
+    "troubleshooting",
+    "telecom",
+    "noc",
+    "sre",
+    "openshift",
+    "oc",
+    "labs"
+  ],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "qbit.scripts",
+        "title": "Qbit: Open work scripts for a topic",
+        "category": "Qbit"
+      },
+      {
+        "command": "qbit.troubleshoot",
+        "title": "Qbit: Troubleshoot a problem",
+        "category": "Qbit"
+      },
+      {
+        "command": "qbit.rca",
+        "title": "Qbit: Open the Telecom RCA tool",
+        "category": "Qbit"
+      },
+      {
+        "command": "qbit.starter",
+        "title": "Qbit: Make a pipeline and Terraform for my project",
+        "category": "Qbit"
+      },
+      {
+        "command": "qbit.lab",
+        "title": "Qbit: Practise in a lab",
+        "category": "Qbit"
+      }
+    ]
+  }
+}

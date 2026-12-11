@@ -1,0 +1,89 @@
+{
+ "topics": [
+  {
+   "id": "linux",
+   "name": "Linux servers",
+   "lab": "linux-lab.html",
+   "ts": [
+    "The server is slow",
+    "A service will not start"
+   ]
+  },
+  {
+   "id": "network",
+   "name": "Network, DNS and SSL",
+   "lab": "cloud-lab.html",
+   "ts": [
+    "An app cannot reach a server",
+    "Browser says 'Not secure' or certificate error"
+   ]
+  },
+  {
+   "id": "python",
+   "name": "Python automation",
+   "lab": "python-lab.html",
+   "ts": [
+    "My Python script fails"
+   ]
+  },
+  {
+   "id": "cloud",
+   "name": "Cloud: AWS and Azure",
+   "lab": "cloud-lab.html",
+   "ts": [
+    "Cannot SSH to a cloud server",
+    "The cloud bill went up"
+   ]
+  },
+  {
+   "id": "k8s",
+   "name": "Docker and Kubernetes",
+   "lab": "k8s-lab.html",
+   "ts": [
+    "A pod is not running"
+   ]
+  },
+  {
+   "id": "openshift",
+   "name": "OpenShift (Red Hat)",
+   "lab": "openshift-lab.html",
+   "ts": [
+    "The cluster shows a degraded operator",
+    "A pod will not start: 'security context constraint'",
+    "The site gives 503 or 'Application is not available'"
+   ]
+  },
+  {
+   "id": "cicd",
+   "name": "CI/CD and Terraform",
+   "lab": "cicd-lab.html",
+   "ts": [
+    "The pipeline failed"
+   ]
+  },
+  {
+   "id": "soc",
+   "name": "Security (SOC)",
+   "lab": "soc-lab.html",
+   "ts": [
+    "I think a server is hacked"
+   ]
+  },
+  {
+   "id": "telecom",
+   "name": "Telecom NOC",
+   "lab": "telecom-tools.html",
+   "ts": [
+    "A site went down"
+   ]
+  },
+  {
+   "id": "office",
+   "name": "Excel, Sheets and Windows",
+   "lab": "flow-lab.html",
+   "ts": [
+    "My automation stopped working"
+   ]
+  }
+ ]
+}
